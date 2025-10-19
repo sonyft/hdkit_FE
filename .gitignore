@@ -1,0 +1,144 @@
+# Ignore bundler config
+/.bundle
+
+# Ignore the default SQLite database
+/db/*.sqlite3
+/db/*.sqlite3-journal
+/db/*.sqlite3-*
+
+# Ignore all logfiles and tempfiles
+/log/*
+/tmp/*
+!/log/.keep
+!/tmp/.keep
+
+# Ignore pidfiles, but keep the directory
+/tmp/pids/*
+!/tmp/pids/
+!/tmp/pids/.keep
+
+# Ignore uploaded files in development
+/storage/*
+!/storage/.keep
+/tmp/storage/*
+!/tmp/storage/
+!/tmp/storage/.keep
+
+# Ignore master key for decrypting credentials
+/config/master.key
+
+# Ignore application configuration
+/config/application.yml
+
+# Ignore environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Ignore node_modules
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Ignore package files
+yarn.lock
+package-lock.json
+
+# Ignore compiled assets
+/public/assets
+/public/packs
+/public/packs-test
+/public/vite
+/public/vite-dev
+
+# Ignore yarn integrity file
+.yarn-integrity
+
+# Ignore coverage directory
+coverage/
+*.lcov
+.nyc_output
+
+# Ignore build artifacts
+/build
+/dist
+
+# Ignore generated documentation
+/doc
+/docs
+
+# Ignore SASS cache
+.sass-cache/
+.compass-cache/
+
+# Ignore Ruby version files
+.ruby-version
+.ruby-gemset
+
+# Ignore RVM files
+.rvmrc
+
+# Ignore rbenv files
+.rbenv-version
+
+# Ignore bundler files
+vendor/bundle/
+
+# Ignore RSpec files
+.rspec
+
+# Ignore Capybara files
+capybara-*.html
+
+# Ignore Byebug files
+.byebug_history
+
+# Ignore Spring files
+/spring/*.pid
+
+# Ignore OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Ignore editor directories and files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Ignore backup files
+*.bak
+*.backup
+*.old
+
+# Ignore database dumps
+*.sql
+*.dump
+
+# Ignore Redis dump file
+dump.rdb
+
+# Ignore TypeScript cache
+*.tsbuildinfo
+
+# Ignore optional npm cache directory
+.npm
+
+# Ignore optional eslint cache
+.eslintcache
+
+# Ignore temporary folders
+tmp/
+temp/
+
+# Ignore log files
+*.log
